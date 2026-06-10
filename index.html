@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- BASE:START (managed by Coding Agent — do not edit) -->
+<base href="/seachelles-laser-center/">
+<!-- BASE:END -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+<!-- SEO Meta Tags -->
+<title>SeaChelles Laser Center | Fernandina Beach, FL</title>
+<meta property="og:title" content="SeaChelles Laser Center | Fernandina Beach, FL" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="SeaChelles Laser Center | Fernandina Beach, FL" />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-mq8fwy7v-8cetw";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  var u=new URL(location.href);var found=null;var changed=false;
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{localStorage.setItem(map[p]+slug,v);}catch(e){}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug);if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug);}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://paymegpt.com/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=4687');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='xiduMUWg';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-img">
+    <img src="https://images.squarespace-cdn.com/content/v1/6775792d3663c1072b14a918/1735771335486-0N9R979ZY92AY4DBTHDY/unsplash-image-KMn4VEeEPR8.jpg" alt="SeaChelles Laser Center Fernandina Beach">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Fernandina Beach, FL &middot; Founded 2021</div>
+    <h1>Where the coast meets your most <em>radiant</em> self</h1>
+    <p class="hero-sub">Premium laser, injectables &amp; aesthetic services — personally tailored by Michelle Strickland, RN. Serving Nassau, Duval &amp; St. Johns counties.</p>
+    <a href="#concierge" class="hero-cta">Chat with us</a>
+  </div>
+</div>
+
+<!-- WAVE -->
+<div class="wave" style="background:#1e3545">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#f7f9fb"/></svg>
+</div>
+
+<!-- CONCIERGE -->
+<div class="concierge-section" id="concierge">
+  <div class="concierge-wrap">
+    <div class="section-tag">Here to help, anytime</div>
+    <div class="section-title">Questions? Just ask Sage.</div>
+    <div class="concierge-text">
+      <p>Not sure which treatment is right for you? Curious about pricing or what to expect? Sage knows the menu inside and out — and can help you get scheduled for a complimentary consult.</p>
+    </div>
+    <iframe src="https://paymegpt.com/agents/78406609/embed" frameborder="0" style="width:100%;max-width:390px;height:560px;border:none;border-radius:10px;"></iframe>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section" style="background:#fff">
+  <div class="section-tag">Meet Michelle</div>
+  <div class="about-content">
+    <img class="about-img" src="https://images.squarespace-cdn.com/content/v1/6775792d3663c1072b14a918/2a9e76e1-8c14-4f10-97bc-c32296bd6e14/Mstrickland2.jpg" alt="Michelle Strickland RN">
+    <div class="about-quote">We recognized a need for high-quality, personalized care right here in our community — and that's exactly what we set out to build.</div>
+    <p class="about-detail"><strong>Michelle Strickland, RN, CPE</strong> founded SeaChelles Laser Center in 2021 after seeing a gap in truly personalized aesthetic care in Fernandina Beach. Under the medical direction of <strong>Dr. Carole Newmans</strong>, the practice has become a trusted destination for clients who want real results — delivered with warmth, expertise, and genuine attention to their goals.</p>
+  </div>
+</div>
+
+<div class="shell-divider">&#x1F41A; &middot; &#x1F30A; &middot; &#x1F41A;</div>
+
+<!-- SERVICES -->
+<div class="section">
+  <div class="section-tag">What we offer</div>
+  <div class="section-title">Treatments &amp; Services</div>
+  <div class="section-sub">Every plan is customized to you — no cookie-cutter protocols here.</div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">&#x2728;</div>
+      <div class="service-body">
+        <div class="service-name">Neurotoxins</div>
+        <div class="service-desc">Botox &amp; Dysport to smooth fine lines and restore a natural, refreshed look — never frozen.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#x1F4AB;</div>
+      <div class="service-body">
+        <div class="service-name">Dermal Filler</div>
+        <div class="service-desc">Restore volume, define contours, and rejuvenate with precision placement by an RN you can trust.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#x1FA78;</div>
+      <div class="service-body">
+        <div class="service-name">PRP &amp; PDO Threads</div>
+        <div class="service-desc">Harness your own biology with Platelet Rich Plasma, or lift &amp; tighten naturally with PDO threads.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#x1F52C;</div>
+      <div class="service-body">
+        <div class="service-name">Fotona Laser</div>
+        <div class="service-desc">Advanced laser treatments for skin resurfacing, rejuvenation, and hair removal — all skin types welcome.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#x1F31F;</div>
+      <div class="service-body">
+        <div class="service-name">GLO Facials</div>
+        <div class="service-desc">A glow-up from the inside out. Customized facial treatments that leave your skin luminous and hydrated.</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#x1F4A8;</div>
+      <div class="service-body">
+        <div class="service-name">ProNox Comfort System</div>
+        <div class="service-desc">Patient-controlled nitrous oxide so every treatment is as comfortable as possible. Your experience matters.</div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:32px">
+    <p style="color:#9ab5c2;font-size:13px;font-weight:300">Also carrying: OURSELF skincare products &middot; Private in-office events available</p>
+  </div>
+</div>
+
+<!-- DETAILS BAR -->
+<div class="details-bar">
+  <div class="details-grid">
+    <div class="detail-item">
+      <div class="detail-label">Location</div>
+      <div class="detail-value">960194 Gateway Blvd, Suite 203<br>Fernandina Beach, FL 32034</div>
+    </div>
+    <div class="detail-item">
+      <div class="detail-label">Phone</div>
+      <div class="detail-value"><a href="tel:9046247274">(904) 624-7274</a><br><a href="tel:9044838917">(904) 483-8917</a></div>
+    </div>
+    <div class="detail-item">
+      <div class="detail-label">Email</div>
+      <div class="detail-value"><a href="mailto:seachelleslasercenter@gmail.com">seachelleslasercenter@gmail.com</a></div>
+    </div>
+    <div class="detail-item">
+      <div class="detail-label">Medical Director</div>
+      <div class="detail-value">Dr. Carole Newmans</div>
+    </div>
+  </div>
+</div>
+
+<!-- HOST AN EVENT -->
+<div class="event-section">
+  <div class="section-tag">Something different</div>
+  <div class="section-title">Host an In-Office Event</div>
+  <div class="event-inner">
+    <p>Gather your friends for a private evening at SeaChelles. Think treatments, good vibes, and a night dedicated to feeling your best — right here in our beautiful suite.</p>
+    <a href="mailto:seachelleslasercenter@gmail.com?subject=Host%20an%20Event%20Inquiry" class="event-btn">Inquire about events</a>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="section-tag">Ready to begin?</div>
+  <div class="cta-title">Your complimentary consultation is waiting.</div>
+  <p class="cta-sub">Every new client starts with a one-on-one consult with Michelle — no pressure, just a real conversation about your goals and what's possible.</p>
+  <a href="tel:9046247274" class="cta-btn">Call to schedule</a>
+  <p class="cta-note">Or <a href="#concierge" style="color:#4a9cb5">chat with Sage</a> to get started right now</p>
+</div>
+
+</body>
+</html>
